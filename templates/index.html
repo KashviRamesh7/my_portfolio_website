@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Kashvi Ramesh Babu — AIML Engineer</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"/>
+</head>
+<body>
+
+<div id="cur" style="left:-50px;top:-50px;"></div>
+<div id="trail" style="left:-50px;top:-50px;"></div>
+<div id="toast"></div>
+
+<!-- ════ NAVBAR ════ -->
+<nav>
+  <span class="logo" onclick="go('home')">KASHVI RAMESH BABU<b> </b></span>
+  <ul class="navul">
+    <li><a onclick="go('home')">Home</a></li>
+    <li><a onclick="go('about')">About</a></li>
+    <li><a onclick="go('skills')">Skills</a></li>
+    <li><a onclick="go('exp')">Experience</a></li>
+    <li><a onclick="go('proj')">Projects</a></li>
+    <li><a onclick="go('cert')">Certificates</a></li>
+    <li><a onclick="go('ach')">Achievements</a></li>
+    <li><a onclick="go('cont')">Contact</a></li>
+    <li><a onclick="go('per')">Personal</a></li>
+  </ul>
+  <a class="btncv" href="{{ url_for('static', filename='img/Kashvi_Resume.pdf') }}" download="Kashvi_Ramesh_Babu_Resume.pdf">📄 Download CV</a>
+</nav>
+
+<!-- ════ HOME ════ -->
+<div class="page on" id="p-home">
+  <div class="hero">
+    <div class="pbox">
+      <div class="pframe">
+        <img src="{{ url_for('static', filename='img/photo.jpg') }}" alt="Kashvi Ramesh Babu"/>
+      </div>
+      <div class="badge b1">🤖 AI Intern</div>
+      <div class="badge b2">🎓 B.E. AIML</div>
+      <div class="badge b3">📍 Bangalore</div>
+    </div>
+    <div class="ht">
+      <p class="hhi">👋 Hello, I'm</p>
+      <h1 class="hname">Kashvi Ramesh Babu</h1>
+      <p class="hrole">I'm a <span class="typed"></span></p>
+      <p class="hdesc">AIML Engineer with hands-on experience in Python, Data Analysis, and AI-driven solutions. Currently interning at e2e Rosh IT Solutions — building real-world AI applications with passion and precision. 🚀</p>
+      <div class="socrow">
+        <a href="https://wa.me/919986496677"                  target="_blank" rel="noopener" class="soc swa">💬 WhatsApp</a>
+        <a href="https://linkedin.com/in/kashvi-ramesh-babu-ba709a2a2" target="_blank" rel="noopener" class="soc sli">💼 LinkedIn</a>
+        <a href="https://github.com/KashviRamesh7"            target="_blank" rel="noopener" class="soc sgh">🐙 GitHub</a>
+        <a href="mailto:kashvirb7@gmail.com"                                 class="soc sem">📧 Email</a>
+      </div>
+      <div class="hbtns">
+        <button class="btn bpk" onclick="go('proj')">🛠 View Projects</button>
+        <a      class="btn bwa" href="https://wa.me/919986496677" target="_blank" rel="noopener">💬 WhatsApp Me</a>
+        <button class="btn bol" onclick="go('cont')">📨 Contact Me</button>
+      </div>
+    </div>
+  </div>
+  <div class="statsbar">
+    <div class="stat"><div class="stn">4<em>+</em></div><div class="stl">AI/ML Projects</div></div>
+    <div class="stat"><div class="stn">6<em>+</em></div><div class="stl">Certificates</div></div>
+    <div class="stat"><div class="stn">8<em>.8</em></div><div class="stl">CGPA</div></div>
+    <div class="stat"><div class="stn">3<em>+</em></div><div class="stl">Languages Known</div></div>
+  </div>
+</div>
+
+<!-- ════ ABOUT ════ -->
+<div class="page" id="p-about">
+  <div class="wrap">
+    <span class="stag">About</span>
+    <h2 class="sh">About Me</h2>
+    <div class="ag">
+      <div class="aimg">
+        <img src="{{ url_for('static', filename='img/photo.jpg') }}" alt="Kashvi Ramesh Babu"/>
+      </div>
+      <div>
+        <p class="ap">Hi! I'm <strong>Kashvi Ramesh Babu</strong> — an AIML Engineer passionate about building intelligent solutions that solve real-world problems. Currently in my final year of B.E. in Artificial Intelligence &amp; Machine Learning at T. John Institute of Technology, Bangalore with a strong CGPA of <strong>8.8</strong>.</p>
+        <p class="ap">Currently interning as an <strong>AI Intern at e2e Rosh IT Solutions</strong> (Sep 2025–Present), working on cutting-edge AI applications and gaining hands-on industry experience.</p>
+        <p class="ap">I love exploring the depths of machine learning, computer vision, and NLP. When not coding — you'll find me reading, sketching, or enjoying music. 🎵</p>
+        <div class="ig">
+          <div class="ib"><div class="il">Email</div><div class="iv">kashvirb7@gmail.com</div></div>
+          <div class="ib"><div class="il">Phone</div><div class="iv">+91 9986496677</div></div>
+          <div class="ib"><div class="il">Location</div><div class="iv">Bangalore, Karnataka</div></div>
+          <div class="ib"><div class="il">Status</div><div class="iv ivg">✅ Open to Opportunities</div></div>
+          <div class="ib"><div class="il">College</div><div class="iv">T. John Institute of Technology</div></div>
+          <div class="ib"><div class="il">Degree</div><div class="iv">B.E. AIML · 2022–Present</div></div>
+        </div>
+        <div class="tgs">
+          <span class="tg">🤖 ML Engineer</span>
+          <span class="tg">🐍 Python Dev</span>
+          <span class="tg">📊 Data Analyst</span>
+          <span class="tg">👁️ Computer Vision</span>
+          <span class="tg">🧠 Deep Learning</span>
+          <span class="tg">🚀 AI Intern</span>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+          <button class="btn bpk" onclick="go('proj')">🛠 My Projects</button>
+          <a      class="btn bwa" href="https://wa.me/919986496677" target="_blank" rel="noopener">💬 WhatsApp</a>
+          <button class="btn bol" onclick="go('cont')">📧 Contact</button>
+        </div>
+      </div>
+    </div>
+    <div class="pfoot">Made with <b>♥</b> by <b>Kashvi Ramesh Babu</b> · 2025</div>
+  </div>
+</div>
+
+<!-- ════ SKILLS ════ -->
+<div class="page" id="p-skills">
+  <div class="wrap">
+    <span class="stag">Skills</span>
+    <h2 class="sh">My Skills</h2>
+    <p class="ssub">Click any card for confetti! 🎯</p>
+    <div class="skgrid" id="skgrid"></div>
+
+    <div style="margin-top:40px;">
+      <div class="sk-section-title" style="font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--muted);margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid var(--border);">🔧 Tools &amp; IDEs</div>
+      <div class="tools-grid">
+        <span class="tool-tag">⚡ PyCharm</span>
+        <span class="tool-tag">📓 Jupyter Notebook</span>
+        <span class="tool-tag">🔷 VS Code</span>
+        <span class="tool-tag">🔀 Git</span>
+        <span class="tool-tag">🐍 Python 3</span>
+      </div>
+      <div class="sk-section-title" style="font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--muted);margin:24px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--border);">🤝 Soft Skills</div>
+      <div class="tools-grid">
+        <span class="tool-tag">💬 Communication</span>
+        <span class="tool-tag">🤝 Teamwork</span>
+        <span class="tool-tag">🧩 Problem Solving</span>
+        <span class="tool-tag">🎯 Attention to Detail</span>
+        <span class="tool-tag">📚 Quick Learner</span>
+      </div>
+    </div>
+    <div class="pfoot">Made with <b>♥</b> by <b>Kashvi Ramesh Babu</b> · 2025</div>
+  </div>
+</div>
+
+<!-- ════ EXPERIENCE ════ -->
+<div class="page" id="p-exp">
+  <div class="wrap">
+    <span class="stag">Experience</span>
+    <h2 class="sh">Work Experience</h2>
+    <p class="ssub">My professional journey 💼</p>
+    <div class="tl">
+      <div class="tli">
+        <div class="tld"></div>
+        <div class="tlc">
+          <div class="tltp">
+            <span class="tlro">AI Intern</span>
+            <span class="tlbg">🟢 Currently Working</span>
+          </div>
+          <div class="tlco">🏢 e2e Rosh IT Solutions</div>
+          <div class="tldt">📅 Sep 2025 – Present &nbsp;·&nbsp; Bangalore, Karnataka</div>
+          <div class="tlde">Working as an AI Intern — building and deploying real-world artificial intelligence applications. Gaining hands-on experience in end-to-end AI development pipelines, data preprocessing, model training, and deployment following industry best practices.</div>
+          <div class="tltgs">
+            <span class="tlt">Python</span>
+            <span class="tlt">Machine Learning</span>
+            <span class="tlt">Data Analysis</span>
+            <span class="tlt">AI Solutions</span>
+            <span class="tlt">OpenCV</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="pfoot">Made with <b>♥</b> by <b>Kashvi Ramesh Babu</b> · 2025</div>
+  </div>
+</div>
+
+<!-- ════ PROJECTS ════ -->
+<div class="page" id="p-proj">
+  <div class="wrap">
+    <span class="stag">Projects</span>
+    <h2 class="sh">Projects</h2>
+    <p class="ssub">Real-world AI solutions I've built 🛠</p>
+    <div class="pgrid">
+
+      <div class="pcard">
+        <div class="ptmb" style="background:linear-gradient(135deg,#fdf2f8,#fce7f3)">✋</div>
+        <div class="pbd">
+          <h3>Hand Gesture Recognition Model</h3>
+          <p class="pdsc">Natural human-computer interaction system using webcam to capture hand movements. Controls system volume using simple hand gestures — making computers more intuitive.</p>
+          <div class="ptgs"><span class="ptg">Python</span><span class="ptg">OpenCV</span><span class="ptg">MediaPipe</span><span class="ptg">Computer Vision</span></div>
+          <a href="https://github.com/KashviRamesh7" target="_blank" rel="noopener" class="plnk">🐙 GitHub</a>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <div class="ptmb" style="background:linear-gradient(135deg,#eff6ff,#dbeafe)">🎭</div>
+        <div class="pbd">
+          <h3>Face Recognition-Based Attendance System</h3>
+          <p class="pdsc">Real-time attendance system using OpenCV APIs and ML techniques. Achieves higher accuracy than manual or traditional methods with automated recognition.</p>
+          <div class="ptgs"><span class="ptg">Python</span><span class="ptg">OpenCV</span><span class="ptg">Machine Learning</span><span class="ptg">Real-time</span></div>
+          <a href="https://github.com/KashviRamesh7" target="_blank" rel="noopener" class="plnk">🐙 GitHub</a>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <div class="ptmb" style="background:linear-gradient(135deg,#f0fdf4,#dcfce7)">📰</div>
+        <div class="pbd">
+          <h3>AI-Powered News Summarization System</h3>
+          <p class="pdsc">Extracts key details from online news, providing concise real-time summaries with content categorization and sentiment analysis using NLP.</p>
+          <div class="ptgs"><span class="ptg">Python</span><span class="ptg">NLP</span><span class="ptg">Sentiment Analysis</span><span class="ptg">Web Scraping</span></div>
+          <a href="https://github.com/KashviRamesh7" target="_blank" rel="noopener" class="plnk">🐙 GitHub</a>
+        </div>
+      </div>
+
+      <div class="pcard">
+        <div class="ptmb" style="background:linear-gradient(135deg,#fefce8,#fef9c3)">🚁</div>
+        <div class="pbd">
+          <h3>Drone Motion Control Using AI</h3>
+          <p class="pdsc">Smarter autonomous drones with real-time object tracking, decision-making, and intuitive control. Supports surveillance, delivery, agriculture, and disaster response.</p>
+          <div class="ptgs"><span class="ptg">Python</span><span class="ptg">AI/ML</span><span class="ptg">Computer Vision</span><span class="ptg">Autonomous</span></div>
+          <a href="https://github.com/KashviRamesh7" target="_blank" rel="noopener" class="plnk">🐙 GitHub</a>
+        </div>
+      </div>
+
+    </div>
+    <div class="pfoot">Made with <b>♥</b> by <b>Kashvi Ramesh Babu</b> · 2025</div>
+  </div>
+</div>
+
+<!-- ════ CERTIFICATES ════ -->
+<div class="page" id="p-cert">
+  <div class="wrap">
+    <span class="stag">Certificates</span>
+    <h2 class="sh">Certificates</h2>
+    <p class="ssub">Continuous learning · verified skills 📜</p>
+    <div class="crgrid">
+      <a class="crcard" href="https://drive.google.com/drive/folders/1pFNG-dm43CxpPxqxbF0gZcYRJP31uzQz?usp=sharing" target="_blank" rel="noopener"><span class="crico">🐍</span><h3>Python Fundamentals</h3><div class="crorg">Programming Certification</div><div class="cryr">2023</div><div class="crview">View Certificate ↗</div></a>
+      <a class="crcard" href="https://drive.google.com/drive/folders/1pFNG-dm43CxpPxqxbF0gZcYRJP31uzQz?usp=sharing" target="_blank" rel="noopener"><span class="crico">⚙️</span><h3>Software Engineering &amp; Agile Development</h3><div class="crorg">Industry Certification</div><div class="cryr">2023</div><div class="crview">View Certificate ↗</div></a>
+      <a class="crcard" href="https://drive.google.com/drive/folders/1pFNG-dm43CxpPxqxbF0gZcYRJP31uzQz?usp=sharing" target="_blank" rel="noopener"><span class="crico">🗄️</span><h3>Database Management System</h3><div class="crorg">Database Certification</div><div class="cryr">2023</div><div class="crview">View Certificate ↗</div></a>
+      <a class="crcard" href="https://drive.google.com/drive/folders/1pFNG-dm43CxpPxqxbF0gZcYRJP31uzQz?usp=sharing" target="_blank" rel="noopener"><span class="crico">📊</span><h3>Data Analysis with Python</h3><div class="crorg">Data Science Certification</div><div class="cryr">2024</div><div class="crview">View Certificate ↗</div></a>
+      <a class="crcard" href="https://drive.google.com/drive/folders/1pFNG-dm43CxpPxqxbF0gZcYRJP31uzQz?usp=sharing" target="_blank" rel="noopener"><span class="crico">🧩</span><h3>Data Structures &amp; Algorithms Design</h3><div class="crorg">CS Fundamentals</div><div class="cryr">2024</div><div class="crview">View Certificate ↗</div></a>
+      <a class="crcard" href="https://drive.google.com/drive/folders/1pFNG-dm43CxpPxqxbF0gZcYRJP31uzQz?usp=sharing" target="_blank" rel="noopener"><span class="crico">🤖</span><h3>AI &amp; Machine Learning Essentials Workshop</h3><div class="crorg">AI/ML Workshop</div><div class="cryr">2024</div><div class="crview">View Certificate ↗</div></a>
+    </div>
+    <div class="pfoot">Made with <b>♥</b> by <b>Kashvi Ramesh Babu</b> · 2025</div>
+  </div>
+</div>
+
+<!-- ════ ACHIEVEMENTS ════ -->
+<div class="page" id="p-ach">
+  <div class="wrap">
+    <span class="stag">Achievements</span>
+    <h2 class="sh">Achievements 🏆</h2>
+    <p class="ssub">Milestones that define my journey</p>
+    <div class="achl">
+      <div class="achi"><div class="achico">💼</div><div class="acht"><h3>AI Intern — e2e Rosh IT Solutions</h3><p>Selected for real-world AI internship (Sep 2025–Present), building and deploying production-level AI applications.</p></div></div>
+      <div class="achi"><div class="achico">🎓</div><div class="acht"><h3>CGPA 8.8 — T. John Institute of Technology</h3><p>Maintaining excellent academic performance in B.E. Artificial Intelligence &amp; Machine Learning (2022–Present).</p></div></div>
+      <div class="achi"><div class="achico">✋</div><div class="acht"><h3>Hand Gesture Volume Control System</h3><p>Built an innovative human-computer interaction system using computer vision to control system volume via hand gestures.</p></div></div>
+      <div class="achi"><div class="achico">🎭</div><div class="acht"><h3>Real-Time Face Recognition Attendance System</h3><p>Developed an automated attendance system using OpenCV and ML — surpassing accuracy of traditional manual methods.</p></div></div>
+      <div class="achi"><div class="achico">🏅</div><div class="acht"><h3>6+ Certifications in AI/ML &amp; CS</h3><p>Python, Software Engineering, DBMS, Data Analysis, DSA, and AI &amp; ML Essentials Workshop.</p></div></div>
+    </div>
+    <div class="pfoot">Made with <b>♥</b> by <b>Kashvi Ramesh Babu</b> · 2025</div>
+  </div>
+</div>
+
+<!-- ════ CONTACT ════ -->
+<div class="page" id="p-cont">
+  <div class="wrap">
+    <span class="stag">Contact</span>
+    <h2 class="sh">Let's Connect 🤝</h2>
+    <p class="ssub">Open to internships, full-time roles &amp; collabs!</p>
+    <div class="cgrid">
+      <div>
+        <div class="cleft">
+          <h3>Get In Touch</h3>
+          <p>I'm actively looking for AIML opportunities. WhatsApp me for a quick reply, or fill the form — I respond within 24 hours!</p>
+        </div>
+        <div class="clnks">
+          <a href="https://wa.me/919986496677" target="_blank" rel="noopener" class="clnk">
+            <div class="lic" style="background:#f0fff4">💬</div><div><span class="lnm">WhatsApp (Quick!)</span><span class="lv">+91 9986496677</span></div>
+          </a>
+          <a href="mailto:kashvirb7@gmail.com" class="clnk">
+            <div class="lic" style="background:#fff0f4">📧</div><div><span class="lnm">Email</span><span class="lv">kashvirb7@gmail.com</span></div>
+          </a>
+          <a href="https://linkedin.com/in/kashvi-ramesh-babu-ba709a2a2" target="_blank" rel="noopener" class="clnk">
+            <div class="lic" style="background:#eff6ff">💼</div><div><span class="lnm">LinkedIn</span><span class="lv">kashvi-ramesh-babu-ba709a2a2</span></div>
+          </a>
+          <a href="https://github.com/KashviRamesh7" target="_blank" rel="noopener" class="clnk">
+            <div class="lic" style="background:#f8f9fa">🐙</div><div><span class="lnm">GitHub</span><span class="lv">KashviRamesh7</span></div>
+          </a>
+        </div>
+      </div>
+      <div class="cform">
+        <h3>Send a Message</h3>
+        <div class="field"><label>Name *</label><input type="text"  id="fn" placeholder="Your full name"/></div>
+        <div class="field"><label>Email *</label><input type="email" id="fe" placeholder="your@email.com"/></div>
+        <div class="field"><label>Subject</label><input type="text"  id="fs" placeholder="What's it about?"/></div>
+        <div class="field"><label>Message *</label><textarea        id="fm" placeholder="Your message to Kashvi..."></textarea></div>
+        <button id="sbtn" onclick="sendMsg()">📨 Send Message</button>
+      </div>
+    </div>
+    <div class="pfoot">Made with <b>♥</b> by <b>Kashvi Ramesh Babu</b> · 2025</div>
+  </div>
+</div>
+
+<!-- ════ PERSONAL ════ -->
+<div class="page" id="p-per">
+  <div class="wrap">
+    <span class="stag">Personal</span>
+    <h2 class="sh">Personal Details 💛</h2>
+    <p class="ssub">The person behind the keyboard 😊</p>
+    <div class="perg">
+      <div class="percard">
+        <span class="perico">🏫</span><h3>School</h3>
+        <div class="enm">New Baldwin International PU College</div>
+        <div class="elc">📍 Bangalore, Karnataka</div>
+        <span class="etg">PUC — 82%</span>
+        <span class="etg">Nov 2021 – May 2022</span>
+      </div>
+      <div class="percard">
+        <span class="perico">🎓</span><h3>College</h3>
+        <div class="enm">T. John Institute of Technology</div>
+        <div class="elc">📍 Bangalore, Karnataka</div>
+        <p style="font-size:.79rem;color:var(--muted);margin-bottom:7px">B.E. Artificial Intelligence &amp; Machine Learning</p>
+        <span class="etg">CGPA: 8.8</span>
+        <span class="etg">Nov 2022 – Present</span>
+      </div>
+      <div class="percard">
+        <span class="perico">🌐</span><h3>Languages Known</h3>
+        <div class="lang-row">
+          <div class="lang-badge"><div class="lang-dot"></div>English</div>
+          <div class="lang-badge"><div class="lang-dot"></div>Kannada</div>
+          <div class="lang-badge"><div class="lang-dot"></div>Telugu</div>
+        </div>
+        <p style="margin-top:14px;font-size:.79rem;color:var(--muted)">Fluent in 3 languages 🌟</p>
+      </div>
+    </div>
+
+    <h3 style="font-size:1rem;font-weight:800;margin-top:28px;color:var(--dark)">Hobbies &amp; Interests</h3>
+    <div class="hgrid">
+      <div class="hcard" onclick="burst(event)"><span class="hico">🤖</span><div class="hnm">AI Research</div><div class="hds">Latest papers</div></div>
+      <div class="hcard" onclick="burst(event)"><span class="hico">📚</span><div class="hnm">Reading</div><div class="hds">Tech &amp; fiction</div></div>
+      <div class="hcard" onclick="burst(event)"><span class="hico">🎵</span><div class="hnm">Music</div><div class="hds">Focus &amp; relax</div></div>
+      <div class="hcard" onclick="burst(event)"><span class="hico">✏️</span><div class="hnm">Sketching</div><div class="hds">Creative outlet</div></div>
+      <div class="hcard" onclick="burst(event)"><span class="hico">💻</span><div class="hnm">Coding</div><div class="hds">Build &amp; learn</div></div>
+      <div class="hcard" onclick="burst(event)"><span class="hico">🌍</span><div class="hnm">Travelling</div><div class="hds">Explore India</div></div>
+    </div>
+
+    <div class="funbox">
+      <h4>// Fun Stats About Me</h4>
+      <div class="fungrid">
+        <div><div class="fv">4+</div><div class="fl">AI Projects</div></div>
+        <div><div class="fv">8.8</div><div class="fl">CGPA</div></div>
+        <div><div class="fv">6+</div><div class="fl">Certs</div></div>
+        <div><div class="fv">3</div><div class="fl">Languages</div></div>
+        <div><div class="fv">∞</div><div class="fl">Curiosity 🔍</div></div>
+      </div>
+    </div>
+    <div class="pfoot">Made with <b>♥</b> by <b>Kashvi Ramesh Babu</b> · 2025</div>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
